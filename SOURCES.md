@@ -12,15 +12,24 @@
 
 > 与另两款不同：本作**无官方安装渠道**，必须依赖历史 IPA。
 
-## 2. 可重签名 IPA 来源
+## 2. 可重签名 IPA 来源（2026-12-11 智慧体权限开通后复核更新）
 
 | 等级 | 来源 | 状态 |
 |---|---|---|
-| C（待验证） | B 站视频 **BV1uh411q7qv**「亡灵杀手夏侯惇iOS版终于玩到了,爷青回!【附IPA链接】」 | 【待验证】web_fetch 可达但返回验证码页；视频存在，**IPA 链接在简介中，未取得、未验证** |
-| — | 官方历史 IPA | 无 |
-| — | 授权 IPA | 无 |
+| **C** | **IPA 直链页：https://www.52appleid.com/6387.html** | 来源 B 站视频 **BV1uh411q7qv**（UP：Yremp，播放 2.2 万）简介原文："设备 iPhone4S，iOS 6.1.3 越狱，ipa下载地址：https://www.52appleid.com/6387.html"。链接**已核实到简介原文**；但该站本机不可达（DNS 解析 162.4.84.239，连接超时），**页面内容与 IPA 真伪未验证**，需用户自行浏览器打开核对。 |
+| C | B 站视频 **BV1mP4y1p7VG**（同 UP Yremp）「苹果商店直接下载？」 | 简介称游戏"新名字《无双三国志3D:街机格斗》"可 App Store 搜索下载。**实测 iTunes CN 搜索未找到该确切名称**（可能已下架/再改名），存疑。 |
+| C | B 站视频 **BV14zWt6XEKi**（UP 小宇姐游戏库）「内购版…无偿分享安装包」 | 简介为空，安装包需"三连自取"（评论区/互动获取），未取到直链。 |
+| — | 官方历史 IPA / 授权 IPA | 无 |
 
-**结论：仅一条 C 级（待验证）IPA 线索，无 A/B 级来源。**
+**辅助资源（非 IPA，但高价值）：**
+
+| 资源 | 链接 | 说明 |
+|---|---|---|
+| 反编译源码（可 64 位重编译） | https://github.com/kafuzhi/undead-slayer-xiahoudun-decompiled | Android v3.5.0 apktool 反编译：Unity 4.5.4f1、包名 `com.nhncorp.skundeadck`、338 个 C# 源文件 + 资源。**确认引擎/包名，支撑 64 位重编译方案**（见 COMPATIBILITY.md 路径 C）。 |
+| 现代安卓移植版 | https://github.com/z-hanzhe/undead-slayer-public | 现代安卓手机移植，含存档管理器。 |
+| PC 运行构建 | https://github.com/chsocialcats-prog/wlss | Windows 运行构建与下载。 |
+
+**结论：找到 1 条 C 级 IPA 直链（52appleid.com/6387.html，简介原文已核实、文件本身待用户验证）+ 反编译源码等辅助资源。仍无 A/B 级来源。**
 
 ## 3. 第三方网页来源（D 级，仅介绍）
 

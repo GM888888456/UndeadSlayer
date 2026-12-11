@@ -1,0 +1,39 @@
+{
+  "materials": {
+    "iron_ore": "铁石",
+    "bone_shard": "骨片",
+    "soul_essence": "魂精",
+    "dragon_sinew": "龙筋"
+  },
+  "enemies": [
+    {"id": "skeleton_soldier", "name": "骷髅兵", "hp": 60, "attack": 12, "defense": 4,
+     "exp": 25, "gold": 15,
+     "drops": [{"material": "iron_ore", "chance": 0.45, "count": 1}]},
+    {"id": "zombie_soldier", "name": "僵尸卒", "hp": 95, "attack": 16, "defense": 6,
+     "exp": 35, "gold": 20,
+     "drops": [{"material": "iron_ore", "chance": 0.35, "count": 1},
+               {"material": "bone_shard", "chance": 0.20, "count": 1}]},
+    {"id": "wraith_archer", "name": "怨灵弓手", "hp": 70, "attack": 21, "defense": 3,
+     "exp": 40, "gold": 22,
+     "drops": [{"material": "bone_shard", "chance": 0.35, "count": 1}]},
+    {"id": "cursed_warrior", "name": "咒刃武士", "hp": 150, "attack": 25, "defense": 10,
+     "exp": 65, "gold": 45,
+     "drops": [{"material": "iron_ore", "chance": 0.50, "count": 1},
+               {"material": "soul_essence", "chance": 0.25, "count": 1}]},
+    {"id": "necromancer", "name": "幽冥方士", "hp": 120, "attack": 29, "defense": 6,
+     "exp": 80, "gold": 60,
+     "drops": [{"material": "soul_essence", "chance": 0.45, "count": 1}]},
+    {"id": "boss_huaxiong", "name": "华雄·亡魂军团长", "hp": 520, "attack": 30, "defense": 12,
+     "exp": 300, "gold": 400, "is_boss": true,
+     "drops": [{"material": "soul_essence", "chance": 1.0, "count": 2},
+               {"material": "iron_ore", "chance": 1.0, "count": 3}]},
+    {"id": "boss_dong_zhuo", "name": "董卓·洛阳炎躯", "hp": 950, "attack": 40, "defense": 18,
+     "exp": 600, "gold": 800, "is_boss": true,
+     "drops": [{"material": "soul_essence", "chance": 1.0, "count": 3},
+               {"material": "dragon_sinew", "chance": 0.6, "count": 1}]},
+    {"id": "boss_zhangjiao", "name": "张角·幽冥大贤师", "hp": 1500, "attack": 50, "defense": 24,
+     "exp": 1500, "gold": 2000, "is_boss": true,
+     "drops": [{"material": "dragon_sinew", "chance": 1.0, "count": 2},
+               {"material": "soul_essence", "chance": 1.0, "count": 5}]}
+  ]
+}

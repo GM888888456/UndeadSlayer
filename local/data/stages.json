@@ -1,0 +1,131 @@
+{
+  "stages": [
+    {"id": "s1", "name": "第一关·虎牢关", "type": "main", "unlock": null,
+     "desc": "亡灵入侵的起点，骷髅兵封锁了关隘。",
+     "waves": [
+       [{"enemy": "skeleton_soldier", "count": 3}],
+       [{"enemy": "skeleton_soldier", "count": 2}, {"enemy": "zombie_soldier", "count": 2}]
+     ],
+     "rewards": {"gold": 120, "exp": 60}},
+
+    {"id": "s2", "name": "第二关·泗水桥", "type": "main", "unlock": "s1",
+     "desc": "僵尸卒在桥头结阵，怨灵弓手居高临下。",
+     "waves": [
+       [{"enemy": "zombie_soldier", "count": 3}],
+       [{"enemy": "zombie_soldier", "count": 2}, {"enemy": "wraith_archer", "count": 2}]
+     ],
+     "rewards": {"gold": 180, "exp": 90}},
+
+    {"id": "b1", "name": "BOSS·华雄·亡魂军团长", "type": "boss", "unlock": "s2",
+     "desc": "关东联军陨落后化为亡魂军团长，把守着通往官渡的道路。",
+     "waves": [[{"enemy": "boss_huaxiong", "count": 1}]],
+     "rewards": {"gold": 400}},
+
+    {"id": "s3", "name": "第三关·官渡", "type": "main", "unlock": "b1",
+     "desc": "官渡古战场怨气冲天，咒刃武士与幽冥方士游荡不散。",
+     "waves": [
+       [{"enemy": "wraith_archer", "count": 3}],
+       [{"enemy": "cursed_warrior", "count": 2}],
+       [{"enemy": "zombie_soldier", "count": 2}, {"enemy": "necromancer", "count": 1}]
+     ],
+     "rewards": {"gold": 260, "exp": 140}},
+
+    {"id": "b2", "name": "BOSS·董卓·洛阳炎躯", "type": "boss", "unlock": "s3",
+     "desc": "焚城的野心凝成洛阳炎躯，挡在长安城下。",
+     "waves": [[{"enemy": "boss_dong_zhuo", "count": 1}]],
+     "rewards": {"gold": 700}},
+
+    {"id": "s4", "name": "第四关·长坂坡", "type": "main", "unlock": "b2",
+     "desc": "长坂坡亡灵潮如黑云压境。",
+     "waves": [
+       [{"enemy": "cursed_warrior", "count": 3}],
+       [{"enemy": "cursed_warrior", "count": 2}, {"enemy": "necromancer", "count": 2}],
+       [{"enemy": "zombie_soldier", "count": 3}, {"enemy": "wraith_archer", "count": 3}]
+     ],
+     "rewards": {"gold": 380, "exp": 220}},
+
+    {"id": "s5", "name": "第五关·赤壁", "type": "main", "unlock": "s4",
+     "desc": "赤壁的沉船燃起幽冥之火，方士们在水上结坛。",
+     "waves": [
+       [{"enemy": "necromancer", "count": 3}],
+       [{"enemy": "cursed_warrior", "count": 3}, {"enemy": "wraith_archer", "count": 2}],
+       [{"enemy": "zombie_soldier", "count": 4}, {"enemy": "cursed_warrior", "count": 2}]
+     ],
+     "rewards": {"gold": 520, "exp": 320}},
+
+    {"id": "s6", "name": "第六关·五丈原", "type": "main", "unlock": "s5",
+     "desc": "五丈原秋风起，亡灵大军在此列下最终阵型。",
+     "waves": [
+       [{"enemy": "cursed_warrior", "count": 4}],
+       [{"enemy": "necromancer", "count": 3}, {"enemy": "wraith_archer", "count": 3}],
+       [{"enemy": "cursed_warrior", "count": 3}, {"enemy": "necromancer", "count": 3}]
+     ],
+     "rewards": {"gold": 700, "exp": 450}},
+
+    {"id": "b3", "name": "最终BOSS·张角·幽冥大贤师", "type": "boss", "unlock": "s6",
+     "desc": "太平道术与幽冥之力合一的亡灵之主，三国平行世界的终结者。",
+     "waves": [[{"enemy": "boss_zhangjiao", "count": 1}]],
+     "rewards": {"gold": 2000}},
+
+    {"id": "fb_ancient_battle", "name": "副本·古战场（材料副本）", "type": "dungeon", "unlock": null,
+     "desc": "可重复刷的材料副本：古战场亡灵掉落打造材料。",
+     "waves": [
+       [{"enemy": "skeleton_soldier", "count": 4}],
+       [{"enemy": "zombie_soldier", "count": 3}, {"enemy": "skeleton_soldier", "count": 2}],
+       [{"enemy": "necromancer", "count": 2}]
+     ],
+     "rewards": {"gold": 80, "exp": 40}},
+
+    {"id": "s1x", "name": "极限·虎牢关", "type": "extreme", "unlock": "s1",
+     "multiplier": {"hp": 2.2, "atk": 1.5, "def": 1.3, "reward": 2.0},
+     "waves": [
+       [{"enemy": "skeleton_soldier", "count": 3}],
+       [{"enemy": "skeleton_soldier", "count": 2}, {"enemy": "zombie_soldier", "count": 2}]
+     ],
+     "rewards": {"gold": 240, "exp": 120}},
+    {"id": "s2x", "name": "极限·泗水桥", "type": "extreme", "unlock": "s2",
+     "multiplier": {"hp": 2.2, "atk": 1.5, "def": 1.3, "reward": 2.0},
+     "waves": [
+       [{"enemy": "zombie_soldier", "count": 3}],
+       [{"enemy": "zombie_soldier", "count": 2}, {"enemy": "wraith_archer", "count": 2}]
+     ],
+     "rewards": {"gold": 360, "exp": 180}},
+    {"id": "s3x", "name": "极限·官渡", "type": "extreme", "unlock": "s3",
+     "multiplier": {"hp": 2.2, "atk": 1.5, "def": 1.3, "reward": 2.0},
+     "waves": [
+       [{"enemy": "wraith_archer", "count": 3}],
+       [{"enemy": "cursed_warrior", "count": 2}],
+       [{"enemy": "zombie_soldier", "count": 2}, {"enemy": "necromancer", "count": 1}]
+     ],
+     "rewards": {"gold": 520, "exp": 280}},
+    {"id": "s4x", "name": "极限·长坂坡", "type": "extreme", "unlock": "s4",
+     "multiplier": {"hp": 2.2, "atk": 1.5, "def": 1.3, "reward": 2.0},
+     "waves": [
+       [{"enemy": "cursed_warrior", "count": 3}],
+       [{"enemy": "cursed_warrior", "count": 2}, {"enemy": "necromancer", "count": 2}],
+       [{"enemy": "zombie_soldier", "count": 3}, {"enemy": "wraith_archer", "count": 3}]
+     ],
+     "rewards": {"gold": 760, "exp": 440}},
+    {"id": "s5x", "name": "极限·赤壁", "type": "extreme", "unlock": "s5",
+     "multiplier": {"hp": 2.2, "atk": 1.5, "def": 1.3, "reward": 2.0},
+     "waves": [
+       [{"enemy": "necromancer", "count": 3}],
+       [{"enemy": "cursed_warrior", "count": 3}, {"enemy": "wraith_archer", "count": 2}],
+       [{"enemy": "zombie_soldier", "count": 4}, {"enemy": "cursed_warrior", "count": 2}]
+     ],
+     "rewards": {"gold": 1040, "exp": 640}},
+    {"id": "s6x", "name": "极限·五丈原", "type": "extreme", "unlock": "s6",
+     "multiplier": {"hp": 2.2, "atk": 1.5, "def": 1.3, "reward": 2.0},
+     "waves": [
+       [{"enemy": "cursed_warrior", "count": 4}],
+       [{"enemy": "necromancer", "count": 3}, {"enemy": "wraith_archer", "count": 3}],
+       [{"enemy": "cursed_warrior", "count": 3}, {"enemy": "necromancer", "count": 3}]
+     ],
+     "rewards": {"gold": 1400, "exp": 900}},
+    {"id": "b3x", "name": "极限·张角·幽冥大贤师", "type": "extreme", "unlock": "b3",
+     "multiplier": {"hp": 3.0, "atk": 1.6, "def": 1.4, "reward": 3.0},
+     "desc": "通关最终 BOSS 后的极限挑战。",
+     "waves": [[{"enemy": "boss_zhangjiao", "count": 1}]],
+     "rewards": {"gold": 6000}}
+  ]
+}

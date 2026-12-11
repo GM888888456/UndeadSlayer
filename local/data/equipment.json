@@ -1,0 +1,25 @@
+{
+  "recipes": [
+    {"id": "iron_sword", "name": "铁剑", "slot": "weapon", "rarity": "common",
+     "base": {"attack": 12},
+     "cost": {"gold": 100, "materials": {"iron_ore": 3}}},
+    {"id": "steel_sword", "name": "精钢剑", "slot": "weapon", "rarity": "rare",
+     "base": {"attack": 26},
+     "cost": {"gold": 400, "materials": {"iron_ore": 6, "soul_essence": 1}}},
+    {"id": "qinggang_sword", "name": "青釭剑", "slot": "weapon", "rarity": "epic",
+     "base": {"attack": 45},
+     "cost": {"gold": 1200, "materials": {"dragon_sinew": 2, "soul_essence": 4, "iron_ore": 10}}},
+    {"id": "leather_armor", "name": "皮甲", "slot": "armor", "rarity": "common",
+     "base": {"defense": 8, "hp": 40},
+     "cost": {"gold": 120, "materials": {"iron_ore": 4}}},
+    {"id": "iron_armor", "name": "铁甲", "slot": "armor", "rarity": "rare",
+     "base": {"defense": 16, "hp": 90},
+     "cost": {"gold": 500, "materials": {"iron_ore": 8, "bone_shard": 4}}},
+    {"id": "soul_jade", "name": "魂玉佩", "slot": "trinket", "rarity": "rare",
+     "base": {"attack": 6, "hp": 30},
+     "cost": {"gold": 200, "materials": {"soul_essence": 2}}},
+    {"id": "white_tiger_talisman", "name": "白虎符", "slot": "trinket", "rarity": "epic",
+     "base": {"attack": 14, "defense": 6},
+     "cost": {"gold": 800, "materials": {"soul_essence": 3, "dragon_sinew": 1}}}
+  ]
+}
